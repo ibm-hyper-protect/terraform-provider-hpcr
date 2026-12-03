@@ -1,3 +1,18 @@
+## 1.18.0 (2026-12-03)
+
+* feat: update Go to 1.27.4 and dependencies (#497) ([49062a9](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/49062a9)), closes [#497](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/497)
+* chore(deps): update go dependencies (#485) ([735c15a](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/735c15a)), closes [#485](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/485)
+* chore(deps): update go dependencies (#486) ([d4fcc81](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/d4fcc81)), closes [#486](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/486)
+* chore(deps): update go dependencies (#488) ([348c5f4](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/348c5f4)), closes [#488](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/488)
+* chore(deps): update go dependencies (#489) ([24ef5b7](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/24ef5b7)), closes [#489](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/489)
+* chore(deps): update go dependencies (#490) ([371d049](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/371d049)), closes [#490](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/490)
+* chore(deps): update go dependencies (#492) ([99bb3e0](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/99bb3e0)), closes [#492](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/492)
+* chore(deps): update go dependencies (#493) ([03eb7c7](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/03eb7c7)), closes [#493](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/493)
+* chore(deps): update go dependencies (#495) ([ae97a57](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/ae97a57)), closes [#495](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/495)
+* chore(deps): update module github.com/huandu/xstrings to v1.6.7 (#494) ([f1d84eb](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/f1d84eb)), closes [#494](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/494)
+* chore(deps): update module github.com/jedib0t/go-pretty/v6 to v6.9.4 (#491) ([da5d5ae](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/da5d5ae)), closes [#491](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/491)
+* chore(deps): update softprops/action-gh-release digest to 88b7839 (#487) ([4724650](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/4724650)), closes [softprops/action-#release](https://github.com/softprops/action-/issues/release) [#487](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/487)
+
 ## <small>1.17.2 (2026-11-26)</small>
 
 * fix(deps): update go dependencies (#484) ([bf36e6f](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/bf36e6f)), closes [#484](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/484)
