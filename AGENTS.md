@@ -7,7 +7,7 @@ This file provides guidance to agents when working with code in this repository.
 Go-based Terraform provider for IBM Hyper Protect Container Runtime (HPCR). Uses **Terraform Plugin Framework** (not the older SDK v2 — depguard bans all `terraform-plugin-sdk/v2` imports).
 
 Module: `github.com/ibm-hyper-protect/terraform-provider-hpcr`
-Go version: `1.27.1` (see `go.mod`)
+Go version: `1.27.4` (see `go.mod`)
 
 ## Commands
 
