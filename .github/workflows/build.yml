@@ -173,6 +173,17 @@ jobs:
             @semantic-release/git@10
             conventional-changelog-conventionalcommits@7
 
+      - name: Append contributors section to GitHub Release
+        if: steps.semantic.outputs.new_release_published == 'true'
+        continue-on-error: true # never block the provider release on contributor credits
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3
+        with:
+          tag_name: v${{ steps.semantic.outputs.new_release_version }}
+          generate_release_notes: true
+          append_body: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
   goreleaser:
     name: Build & Publish Terraform Provider
     needs: release
