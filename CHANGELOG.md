@@ -1,3 +1,7 @@
+## <small>1.19.1 (2026-12-10)</small>
+
+* fix(deps): update go dependencies (#513) ([5abb2cd](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/5abb2cd)), closes [#513](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/513)
+
 ## 1.19.0 (2026-12-09)
 
 * chore(deps): update go dependencies (#496) ([c11f7a7](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/c11f7a7)), closes [#496](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/496)
