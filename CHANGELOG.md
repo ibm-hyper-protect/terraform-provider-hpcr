@@ -1,3 +1,13 @@
+## 1.20.0 (2026-12-15)
+
+* feat: Add Rev31 encryption certificate (#520) ([1f8dde2](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/1f8dde2)), closes [#520](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/520)
+* chore(deps): update go dependencies (#511) ([97e61b1](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/97e61b1)), closes [#511](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/511)
+* chore(deps): update go dependencies (#515) ([5d962bb](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/5d962bb)), closes [#515](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/515)
+* chore(deps): update go dependencies (#516) ([99d0132](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/99d0132)), closes [#516](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/516)
+* chore(deps): update go dependencies (#517) ([eab8a94](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/eab8a94)), closes [#517](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/517)
+* chore(deps): update module github.com/jedib0t/go-pretty/v6 to v6.9.6 (#514) ([ee9049c](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/ee9049c)), closes [#514](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/514)
+* chore(deps): update softprops/action-gh-release digest to 76df9a0 (#518) ([2d8eabd](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/2d8eabd)), closes [softprops/action-#release](https://github.com/softprops/action-/issues/release) [#518](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/518)
+
 ## <small>1.19.1 (2026-12-10)</small>
 
 * fix(deps): update go dependencies (#513) ([5abb2cd](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/5abb2cd)), closes [#513](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/513)
