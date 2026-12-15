@@ -1,3 +1,7 @@
+## 1.22.0 (2026-12-15)
+
+* feat: Add CCRT 2.2.4.4 encryption cert (#522) ([58b0339](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/58b0339)), closes [#522](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/522)
+
 ## 1.21.0 (2026-12-15)
 
 * feat: Add CCRV 1.1.3.3 encryption cert (#521) ([359f309](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/359f309)), closes [#521](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/521)
