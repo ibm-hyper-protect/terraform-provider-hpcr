@@ -1,3 +1,10 @@
+## <small>1.22.1 (2026-12-17)</small>
+
+* fix(deps): update module github.com/ibm-hyper-protect/contract-go/v3 to v3.9.1 (#525) ([e5576da](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/e5576da)), closes [#525](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/525)
+* chore(deps): update go dependencies (#519) ([08a25ea](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/08a25ea)), closes [#519](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/519)
+* chore(deps): update go dependencies (#523) ([d56f1c8](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/d56f1c8)), closes [#523](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/523)
+* chore(deps): update go dependencies (#524) ([22cb468](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/22cb468)), closes [#524](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/524)
+
 ## 1.22.0 (2026-12-15)
 
 * feat: Add CCRT 2.2.4.4 encryption cert (#522) ([58b0339](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/58b0339)), closes [#522](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/522)
