@@ -32,8 +32,8 @@ github.com/hashicorp/terraform-svchost v0.2.1 h1:ubvrTFw3Q7CsoEaX7V06PtCTKG3wu7G
 github.com/hashicorp/terraform-svchost v0.2.1/go.mod h1:zDMheBLvNzu7Q6o9TBvPqiZToJcSuCLXjAXxBslSky4=
 github.com/hashicorp/yamux v0.1.2 h1:XtB8kyFOyHXYVFnwT5C3+Bdo8gArse7j2AQ0DA0Uey8=
 github.com/hashicorp/yamux v0.1.2/go.mod h1:C+zze2n6e/7wshOZep2A70/aQU6QBRWJO/G6FT1wIns=
-github.com/ibm-hyper-protect/contract-go/v3 v3.9.1 h1:ZxLl5y2WOiIs4Jc6hE989zGU4KTtamTUVwy9rRo5lzM=
-github.com/ibm-hyper-protect/contract-go/v3 v3.9.1/go.mod h1:abd8lLVZ+kOC0ONnCy4nYW8d6f/ykf6ictQPYrEZDPs=
+github.com/ibm-hyper-protect/contract-go/v3 v3.10.0 h1:oO6U5NFO3GVuxV7onYT9HQYVQGBfneTLL2nJ/jcebWg=
+github.com/ibm-hyper-protect/contract-go/v3 v3.10.0/go.mod h1:abd8lLVZ+kOC0ONnCy4nYW8d6f/ykf6ictQPYrEZDPs=
 github.com/jhump/protoreflect v1.17.0 h1:qOEr613fac2lOuTgWN4tPAtLL7fUSbuJL5X5XumQh94=
 github.com/jhump/protoreflect v1.17.0/go.mod h1:h9+vUUL38jiBzck8ck+6G/aeMX8Z4QUY/NiJPwPNi+8=
 github.com/kr/pretty v0.2.1/go.mod h1:ipq/a2n7PKx3OHsz4KJII5eveXtPO4qwEXGdVfWzfnI=
