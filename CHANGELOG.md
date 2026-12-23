@@ -1,3 +1,14 @@
+## <small>1.22.2 (2026-12-23)</small>
+
+* fix(deps): update go dependencies (#533) ([7f3872c](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/7f3872c)), closes [#533](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/533)
+* chore(deps): update go dependencies (#530) ([e020e9b](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/e020e9b)), closes [#530](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/530)
+* chore(deps): update go dependencies (#531) ([48b19f3](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/48b19f3)), closes [#531](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/531)
+* chore(deps): update go dependencies (#532) ([603b645](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/603b645)), closes [#532](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/532)
+* chore(deps): update golangci/golangci-lint-action action to v10 (#526) ([6804a37](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/6804a37)), closes [#526](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/526)
+* chore(deps): update module github.com/go-viper/mapstructure/v2 to v2.6.0 (#528) ([9c3e311](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/9c3e311)), closes [#528](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/528)
+* chore(deps): update module github.com/spf13/cast to v1.11.0 (#529) ([2a2ba87](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/2a2ba87)), closes [#529](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/529)
+* chore(deps): update softprops/action-gh-release digest to b8fc24e (#527) ([07dbd3a](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/07dbd3a)), closes [softprops/action-#release](https://github.com/softprops/action-/issues/release) [#527](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/527)
+
 ## <small>1.22.1 (2026-12-17)</small>
 
 * fix(deps): update module github.com/ibm-hyper-protect/contract-go/v3 to v3.9.1 (#525) ([e5576da](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/commit/e5576da)), closes [#525](https://github.com/ibm-hyper-protect/terraform-provider-hpcr/issues/525)
