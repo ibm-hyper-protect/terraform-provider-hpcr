@@ -176,7 +176,7 @@ jobs:
       - name: Append contributors section to GitHub Release
         if: steps.semantic.outputs.new_release_published == 'true'
         continue-on-error: true # never block the provider release on contributor credits
-        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
         with:
           tag_name: v${{ steps.semantic.outputs.new_release_version }}
           generate_release_notes: true
@@ -232,7 +232,7 @@ jobs:
           echo "SBOM_FILE=${SBOM_FILE}" >> $GITHUB_ENV
 
       - name: Upload SBOM to GitHub Release
-        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
         with:
           tag_name: v${{ needs.release.outputs.new_release_version }}
           files: ${{ env.SBOM_FILE }}
